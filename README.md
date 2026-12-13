@@ -1,4 +1,4 @@
-# 🛡️ Wazuh Active Response Lab — Intrusion Prevention System (IPS)
+# Wazuh Active Response Lab — Intrusion Prevention System (IPS)
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-4.x-blue?style=flat-square)
 ![IPtables](https://img.shields.io/badge/IPtables-Linux-orange?style=flat-square)
@@ -6,7 +6,7 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420?style=flat-square)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-T1110.001-red?style=flat-square)
 
-## 📌 Descrição do Projeto
+## Descrição do Projeto
 
 Este projeto demonstra a implementação de uma camada de **Defesa Ativa** utilizando o SIEM Wazuh em um ambiente Ubuntu Server. O objetivo foi configurar o sistema para detectar ataques de força bruta via SSH e automatizar a resposta de mitigação diretamente no firewall (IPtables), com notificação em tempo real via Discord.
 
@@ -14,7 +14,7 @@ O lab simula um cenário realista de SOC Tier 1, onde o analista não precisa in
 
 ---
 
-## 🗺️ Arquitetura do Lab
+## Arquitetura do Lab
 
 ```
 ┌─────────────────────┐       SSH Brute Force        ┌─────────────────────┐
@@ -43,7 +43,7 @@ O lab simula um cenário realista de SOC Tier 1, onde o analista não precisa in
 
 ---
 
-## 🎯 Mapeamento MITRE ATT&CK
+## Mapeamento MITRE ATT&CK
 
 | Tática | Técnica | ID | Descrição |
 |---|---|---|---|
@@ -58,7 +58,7 @@ O lab simula um cenário realista de SOC Tier 1, onde o analista não precisa in
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 | Tecnologia | Função |
 |------------|--------|
@@ -71,7 +71,7 @@ O lab simula um cenário realista de SOC Tier 1, onde o analista não precisa in
 
 ---
 
-## ⚙️ Implementação Técnica
+## Implementação Técnica
 
 ### Configuração do Active Response (`ossec.conf`)
 
@@ -125,7 +125,7 @@ A cor do embed no Discord varia automaticamente conforme o risco:
 
 ---
 
-## 🤖 Integração ChatOps — Discord Webhook
+## Integração ChatOps — Discord Webhook
 
 Para aproximar o lab de um ambiente de SOC real, implementei uma integração via Webhook com o Discord, permitindo que alertas sejam entregues ao canal da equipe de segurança em tempo real.
 
@@ -144,7 +144,7 @@ Para aproximar o lab de um ambiente de SOC real, implementei uma integração vi
 
 ---
 
-## 📊 Prova de Conceito (PoC)
+## Prova de Conceito (PoC)
 
 Durante o teste, o sistema identificou o IP `192.168.100.9` realizando múltiplas tentativas de login inválido via SSH.
 
@@ -168,7 +168,7 @@ Após 600 segundos, o Wazuh removeu automaticamente a regra de bloqueio, restaur
 
 ---
 
-## ⚠️ Limitações e Considerações Operacionais
+## Limitações e Considerações Operacionais
 
 ### Falsos positivos
 
@@ -185,7 +185,7 @@ O principal risco desta configuração é o bloqueio acidental de um administrad
 
 ---
 
-## 📁 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```
 wazuh-active-response-ips/
@@ -201,7 +201,7 @@ wazuh-active-response-ips/
 
 ---
 
-## 🔭 Próximos Passos
+## Próximos Passos
 
 -  🔄 Integrar com **TheHive** para abertura automática de casos a cada bloqueio
 -  ✅ Adicionar enriquecimento de IP com **AbuseIPDB** (reputação do atacante)
@@ -210,7 +210,7 @@ wazuh-active-response-ips/
 
 ---
 
-## 📚 Referências
+## Referências
 
 - [Wazuh Active Response Documentation](https://documentation.wazuh.com/current/user-manual/capabilities/active-response/)
 - [MITRE ATT&CK — T1110.001: Password Guessing](https://attack.mitre.org/techniques/T1110/001/)
